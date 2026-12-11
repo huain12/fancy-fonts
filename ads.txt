@@ -1,0 +1,6 @@
+# ads.txt — Fancy Font Generator Pro
+# PLACEHOLDER ONLY.
+# No advertising network entries have been added yet.
+# When the site owner supplies a real ad-network publisher ID,
+# add the authorised seller line here as instructed by that network.
+# Do NOT invent a publisher ID.
