@@ -44,7 +44,7 @@
     <div class="container article">
       <h1>Contact Us</h1>
       <p>Have feedback, found a broken style, or want to suggest a new feature? Send us a message. This website has no server-side form — submitting the form below opens your email app with a pre-filled message to us.</p>
-      <p><strong>Email:</strong> <a href="mailto:huain324@gmail.com">huain324@gmail.com</a></p>
+      <p><strong>Email:</strong> <a href="mailto:support@example.com">support@example.com</a></p>
       <form id="contact-form" class="tool-panel" style="margin-top:20px;">
         <div class="form-row">
           <label for="cf-name">Your name</label>
@@ -100,7 +100,7 @@
       <div>
         <h3>Contact</h3>
         <ul>
-          <li><a href="mailto:huain324@gmail.com">huain324@gmail.com</a></li>
+          <li><a href="mailto:support@example.com">support@example.com</a></li>
         </ul>
       </div>
     </div>
@@ -120,8 +120,8 @@ document.getElementById('contact-form').addEventListener('submit', function (e) 
   var subject = document.getElementById('cf-subject').value.trim();
   var message = document.getElementById('cf-message').value.trim();
   var body = 'Name: ' + name + '\nEmail: ' + email + '\n\n' + message;
-  var link = 'mailto:huain324@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-  document.getElementById('cf-note').textContent = 'Opening your email app… if it does not open, email us directly at huain324@gmail.com.';
+  var link = 'mailto:support@example.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  document.getElementById('cf-note').textContent = 'Opening your email app… if it does not open, email us directly at support@example.com.';
   window.location.href = link;
 });
 </script>
